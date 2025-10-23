@@ -1,0 +1,95 @@
+@font-face {
+  font-family: 'Schwifty'; 
+  src: url('../assets/fonts/get_schwifty__a_rick_and_morty_font_by_jonizaak_dajw4u8-webfont.woff2') format('woff2'),
+         url('../assets/fonts/get_schwifty__a_rick_and_morty_font_by_jonizaak_dajw4u8-webfont.woff') format('woff'); 
+  font-weight: normal;
+  font-style: normal;
+}
+body{
+  font-family: sans-serif;
+  background: linear-gradient(
+    160deg, 
+    rgba(10, 50, 60, 0.95),     
+    rgba(20, 80, 20, 0.9),      
+    rgba(50, 0, 100, 0.95),     
+    rgba(0, 150, 0, 0.7),        
+    rgba(0, 0, 0, 0.98)          
+  );
+
+}
+
+
+.fondo{
+   background-image: url(../assets/img/file.svg ) ;
+   background-size: cover;
+   background-position: center center;
+   padding: 50px;
+  
+   
+   
+}
+
+.letra{
+    font-family:'Schwifty', cursive;
+    color: #4df0ff !important;
+    text-shadow: 
+        
+        -3px -3px 0 #000,
+         3px -3px 0 #000,
+        -3px  3px 0 #000,
+         3px  3px 0 #000,
+        
+        
+        -4px -4px 0 #000,
+         4px  4px 0 #000,
+        
+        
+         0 0 10px #77ff20,
+         0 0 20px #77ff20,
+         0 0 30px #77ff20;
+}
+
+.nav-link:hover {
+  color: #00FF66 !important;
+  cursor: pointer;
+}
+
+.btn{
+    background-color: #4df0ff !important;
+    border: 2px solid white;
+}
+.btn:hover {
+  background: radial-gradient(circle at center, #00ff99, #00cc44, #004d00);
+  color: #fff;
+  border: none;
+  font-weight: bold;
+  padding: 12px 32px;
+  text-shadow: 0 0 10px #00ff99;
+  box-shadow: 0 0 20px #00ff99, inset 0 0 10px #00cc44;
+  transition: all 0.4s ease-in-out;
+}
+.modal-content{
+  background: radial-gradient(circle at center, #00ff99, #00cc44, #146214);
+}
+
+.card-img-top{
+  
+  height: 250px;
+} 
+.d-block{
+  height: 700px;
+}
+
+
+.planeta{
+ 
+background: radial-gradient(circle at top left, #00ff66, #0077ff, #2e005f);
+
+border-radius: 50% 50% 0 0;
+
+
+}
+
+
+
+  
